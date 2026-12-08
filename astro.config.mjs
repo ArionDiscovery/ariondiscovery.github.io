@@ -7,7 +7,7 @@ import mdx from '@astrojs/mdx';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://zenix.farrosfr.com',
+  site: 'https://ariondiscovery.github.io',
   base: '/',
   trailingSlash: 'always',
 
